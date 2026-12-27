@@ -56,10 +56,10 @@ It helps users browse and buy products easily from home, and helps the store own
 **What additional information, if any, would you like to store about your users?**
 
 - Username - String
-- Password
+- Password - string
 - address — String
 - phone — String
-- A list of saved items
+- A list of saved items - string
 
 **Would your application benefit from different user roles?**
 
